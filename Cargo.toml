@@ -1,0 +1,16 @@
+[package]
+name = "drainwatch"
+version = "0.1.0"
+edition = "2021"
+description = "Detects blocked drains from water-level readings: orifice mass balance, Isolation Forest, Muskingum routing"
+license = "MIT"
+readme = "README.md"
+keywords = ["iot", "anomaly-detection", "hydrology", "isolation-forest", "embedded"]
+categories = ["science", "algorithms"]
+
+[dependencies]
+
+[profile.release]
+lto = true
+codegen-units = 1
+strip = true

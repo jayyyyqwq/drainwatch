@@ -1,0 +1,10 @@
+.PHONY: build setup test vet lint fmt
+
+build:
+	cargo build --release
+
+test:
+	cargo test
+
+lint:
+	cargo clippy --all-targets -- -D warnings

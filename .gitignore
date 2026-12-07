@@ -1,0 +1,12 @@
+.env
+*.verdicts.jsonl
+/target/
+*.audit.jsonl
+*.sqlite
+*.wav
+
+# Local publishing materials
+/linkedin.md
+/github.sh
+
+/Data.zip
